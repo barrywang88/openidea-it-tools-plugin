@@ -38,7 +38,9 @@ The plugin declares exactly one capability:
 
 - `clipboard` (required, medium risk) — every tool has a copy button, and some tools (hash text, token generator, encrypt) exist only to hand a value to the clipboard. The web view reads and writes the clipboard only when you press copy, and runs no other privileged operation.
 
-No `network:`, `process:`, `fileSystem:` or any other capability is requested. Host communication is limited to the clipboard bridge; there is no `openidea.postMessage` channel and no wasm component.
+No `network:`, `process:`, `fileSystem:` or any other capability is requested, and there is no wasm component or `postMessage` channel to plugin code.
+
+The only host API the page calls beyond the clipboard is `openidea.openFile` — the IDE's own open dialog, used by the Base64 file converter when you click "Pick a file with the IDE dialog". It is user-initiated, returns just the chosen file's name and bytes to the page, needs no declared capability, and falls back to a plain `<input type="file">` when the host does not provide it. The page never enumerates or writes files: the download path goes through the sandbox's own `<a download>` link.
 
 ## Build from source
 
