@@ -1,0 +1,37 @@
+{
+  "name": "openidea-it-tools-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Build tooling for the IT Tools OpenIDEA plugin (bundles src/ into web/app.js).",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.2.0"
+  },
+  "dependencies": {
+    "@scure/bip39": "^2.5.0",
+    "bcryptjs": "^3.0.3",
+    "cron-parser": "^5.10.7",
+    "cronstrue": "^3.68.0",
+    "crypto-js": "^4.2.0",
+    "diff": "^9.0.0",
+    "figlet": "^1.13.0",
+    "ibantools": "^4.5.4",
+    "js-yaml": "^5.6.0",
+    "libphonenumber-js": "^1.13.18",
+    "mathjs": "^15.3.0",
+    "mime-db": "^1.54.0",
+    "node-forge": "^1.4.4",
+    "papaparse": "^5.7.1",
+    "qrcode-generator": "^2.0.4",
+    "smol-toml": "^1.9.1",
+    "sql-formatter": "^15.10.0",
+    "ua-parser-js": "^2.0.11",
+    "xml-formatter": "^3.7.1",
+    "zxcvbn": "^4.4.2"
+  }
+}

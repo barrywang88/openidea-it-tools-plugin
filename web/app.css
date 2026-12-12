@@ -1,0 +1,379 @@
+/* IT Tools — styles for the OpenIDEA web view.
+   The host sets the --openidea-* variables on the frame root; the :where() blocks
+   below only fill in defaults so the page also looks right outside the IDE. */
+
+:where(:root) {
+  --openidea-bg: #ffffff;
+  --openidea-bg-elevated: #f6f8fa;
+  --openidea-bg-hover: #eef1f5;
+  --openidea-bg-selected: #e2ecfb;
+  --openidea-bg-input: #ffffff;
+  --openidea-fg: #24292f;
+  --openidea-fg-strong: #1b1f23;
+  --openidea-fg-muted: #6b7785;
+  --openidea-border: #d5dae1;
+  --openidea-focus-ring: #2f6fde;
+  --openidea-link: #2f6fde;
+  --openidea-accent: #2f6fde;
+  --openidea-fg-on-accent: #ffffff;
+  --openidea-danger: #d1242f;
+  --openidea-warning: #bf8700;
+  --openidea-success: #1a7f37;
+  --openidea-info: #0969da;
+  --openidea-font-ui: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --openidea-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --openidea-font-size: 13px;
+}
+
+:where([data-theme="dark"]) {
+  --openidea-bg: #1e1f22;
+  --openidea-bg-elevated: #2b2d30;
+  --openidea-bg-hover: #32353a;
+  --openidea-bg-selected: #2e436e;
+  --openidea-bg-input: #2b2d30;
+  --openidea-fg: #d4d4d4;
+  --openidea-fg-strong: #ffffff;
+  --openidea-fg-muted: #8b949e;
+  --openidea-border: #3c3f44;
+  --openidea-focus-ring: #548af7;
+  --openidea-link: #548af7;
+  --openidea-accent: #548af7;
+  --openidea-fg-on-accent: #ffffff;
+  --openidea-danger: #f47067;
+  --openidea-warning: #d29922;
+  --openidea-success: #56d364;
+  --openidea-info: #58a6ff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+  margin: 0;
+  color: var(--openidea-fg);
+  font-family: var(--openidea-font-ui);
+  font-size: var(--openidea-font-size);
+  background: transparent;
+}
+
+body { overflow: hidden; }
+
+#app { height: 100%; }
+
+/* ---------- shell ---------- */
+
+.app {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  height: 100%;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  min-height: var(--openidea-corner-inset-height, 0px);
+  padding-right: calc(var(--openidea-corner-inset-width, 0px) + 8px);
+  border-bottom: 1px solid var(--openidea-border);
+  background: var(--openidea-bg-elevated);
+}
+
+.topbar .brand {
+  font-weight: 600;
+  color: var(--openidea-fg-strong);
+  white-space: nowrap;
+}
+
+.topbar .search {
+  flex: 1;
+  min-width: 0;
+}
+
+.body {
+  display: grid;
+  grid-template-columns: 216px minmax(0, 1fr);
+  min-height: 0;
+}
+
+.sidebar {
+  border-right: 1px solid var(--openidea-border);
+  overflow: auto;
+  padding: 6px 0 12px;
+  background: var(--openidea-bg-elevated);
+}
+
+.group-title {
+  padding: 8px 12px 4px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--openidea-fg-muted);
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  padding: 4px 12px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.nav-item:hover { background: var(--openidea-bg-hover); }
+.nav-item.active { background: var(--openidea-bg-selected); color: var(--openidea-fg-strong); }
+.nav-item .ico { flex: none; width: 18px; text-align: center; }
+.nav-item .label { overflow: hidden; text-overflow: ellipsis; }
+
+.sidebar .empty {
+  padding: 12px;
+  color: var(--openidea-fg-muted);
+}
+
+.main {
+  min-width: 0;
+  min-height: 0;
+  overflow: auto;
+  padding: 12px 16px 24px;
+}
+
+.tool-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.tool-head .titles { flex: 1; min-width: 0; }
+.tool-head h1 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--openidea-fg-strong);
+}
+.tool-head p {
+  margin: 2px 0 0;
+  color: var(--openidea-fg-muted);
+}
+
+.tool-body { display: flex; flex-direction: column; gap: 10px; }
+
+/* ---------- widgets ---------- */
+
+input[type="text"], input[type="number"], input[type="password"], input[type="search"], select, textarea {
+  width: 100%;
+  padding: 4px 6px;
+  color: var(--openidea-fg);
+  background: var(--openidea-bg-input);
+  border: 1px solid var(--openidea-border);
+  border-radius: 3px;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+textarea { resize: vertical; min-height: 64px; line-height: 1.45; }
+
+input:focus, select:focus, textarea:focus, button:focus-visible {
+  outline: 1px solid var(--openidea-focus-ring);
+  outline-offset: -1px;
+}
+
+.mono, textarea.mono, input.mono { font-family: var(--openidea-font-mono); }
+
+button {
+  padding: 4px 10px;
+  color: var(--openidea-fg);
+  background: var(--openidea-bg-elevated);
+  border: 1px solid var(--openidea-border);
+  border-radius: 3px;
+  font: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+button:hover:not(:disabled) { background: var(--openidea-bg-hover); }
+button:disabled { opacity: .55; cursor: default; }
+
+button.primary {
+  color: var(--openidea-fg-on-accent);
+  background: var(--openidea-accent);
+  border-color: var(--openidea-accent);
+}
+button.primary:hover:not(:disabled) { filter: brightness(1.08); background: var(--openidea-accent); }
+
+button.small { padding: 2px 6px; font-size: 12px; }
+button.ghost { background: transparent; border-color: transparent; }
+button.ghost:hover:not(:disabled) { background: var(--openidea-bg-hover); }
+button.active { background: var(--openidea-bg-selected); border-color: var(--openidea-accent); }
+
+.field { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.field > label { font-size: 12px; color: var(--openidea-fg-muted); }
+.field > .hint { font-size: 12px; color: var(--openidea-fg-muted); }
+
+.row { display: flex; gap: 8px; align-items: flex-end; flex-wrap: wrap; }
+.row > .field { flex: 1 1 160px; max-width: 320px; }
+.row.tight { align-items: center; }
+
+.col { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; }
+.grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
+
+.card {
+  border: 1px solid var(--openidea-border);
+  border-radius: 4px;
+  background: var(--openidea-bg-elevated);
+  padding: 8px 10px;
+  min-width: 0;
+}
+.card > .card-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--openidea-fg-muted);
+  margin-bottom: 6px;
+}
+
+.check { display: flex; align-items: center; gap: 5px; cursor: pointer; white-space: nowrap; }
+.check input { width: auto; }
+
+.alert {
+  padding: 6px 8px;
+  border: 1px solid var(--openidea-border);
+  border-left-width: 3px;
+  border-radius: 3px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.alert.error { border-left-color: var(--openidea-danger); color: var(--openidea-danger); }
+.alert.warn { border-left-color: var(--openidea-warning); }
+.alert.ok { border-left-color: var(--openidea-success); }
+.alert.info { border-left-color: var(--openidea-info); }
+
+.note { color: var(--openidea-fg-muted); font-size: 12px; }
+
+.kv { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 3px 12px; }
+.kv > dt { color: var(--openidea-fg-muted); }
+.kv > dd { margin: 0; overflow-wrap: anywhere; }
+.kv > dd.mono { font-family: var(--openidea-font-mono); }
+
+table.data {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+table.data th, table.data td {
+  padding: 3px 8px;
+  border-bottom: 1px solid var(--openidea-border);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+table.data th {
+  position: sticky;
+  top: 0;
+  background: var(--openidea-bg-elevated);
+  font-size: 12px;
+  color: var(--openidea-fg-muted);
+  font-weight: 600;
+}
+table.data td.num, table.data th.num { text-align: right; }
+table.data.digest td:first-child, table.data.digest th:first-child { white-space: nowrap; }
+
+.table-wrap { max-height: 420px; overflow: auto; border: 1px solid var(--openidea-border); border-radius: 4px; }
+
+pre.code {
+  margin: 0;
+  padding: 8px;
+  overflow: auto;
+  max-height: 420px;
+  background: var(--openidea-bg-input);
+  border: 1px solid var(--openidea-border);
+  border-radius: 4px;
+  font-family: var(--openidea-font-mono);
+  line-height: 1.45;
+  white-space: pre;
+}
+
+.stats { display: flex; flex-wrap: wrap; gap: 8px; }
+.stat {
+  border: 1px solid var(--openidea-border);
+  border-radius: 4px;
+  padding: 6px 10px;
+  min-width: 96px;
+  background: var(--openidea-bg-elevated);
+}
+.stat .v { font-size: 16px; font-weight: 600; color: var(--openidea-fg-strong); font-variant-numeric: tabular-nums; }
+.stat .l { font-size: 11px; color: var(--openidea-fg-muted); }
+
+.out-head { display: flex; align-items: center; gap: 6px; }
+.out-head .spacer { flex: 1; }
+
+.tag {
+  display: inline-block;
+  padding: 0 5px;
+  border: 1px solid var(--openidea-border);
+  border-radius: 8px;
+  font-size: 11px;
+  color: var(--openidea-fg-muted);
+}
+
+.diff-line { font-family: var(--openidea-font-mono); white-space: pre-wrap; word-break: break-all; padding: 0 4px; }
+.diff-add { background: color-mix(in srgb, var(--openidea-success) 18%, transparent); }
+.diff-del { background: color-mix(in srgb, var(--openidea-danger) 18%, transparent); }
+
+.emoji-grid { display: flex; flex-wrap: wrap; gap: 2px; max-height: 380px; overflow: auto; }
+.emoji-grid button { border: 0; background: transparent; font-size: 20px; padding: 2px 4px; line-height: 1.2; }
+.emoji-grid button:hover { background: var(--openidea-bg-hover); }
+
+.qr-box { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.qr-box canvas, .qr-box svg { background: #fff; padding: 8px; border-radius: 4px; image-rendering: pixelated; }
+
+.wysiwyg {
+  min-height: 160px;
+  padding: 8px;
+  border: 1px solid var(--openidea-border);
+  border-radius: 4px;
+  background: var(--openidea-bg-input);
+  overflow: auto;
+}
+
+.markdown h2 { font-size: 14px; margin: 14px 0 4px; color: var(--openidea-fg-strong); }
+.markdown p { margin: 4px 0; }
+.markdown pre {
+  margin: 4px 0 10px;
+  padding: 6px 8px;
+  background: var(--openidea-bg-input);
+  border: 1px solid var(--openidea-border);
+  border-radius: 4px;
+  overflow: auto;
+}
+.markdown code { font-family: var(--openidea-font-mono); }
+
+.toast-host {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  z-index: 10;
+  pointer-events: none;
+}
+.toast {
+  padding: 6px 10px;
+  border: 1px solid var(--openidea-border);
+  border-left: 3px solid var(--openidea-accent);
+  border-radius: 3px;
+  background: var(--openidea-bg-elevated);
+  color: var(--openidea-fg);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .25);
+}
+.toast.error { border-left-color: var(--openidea-danger); }

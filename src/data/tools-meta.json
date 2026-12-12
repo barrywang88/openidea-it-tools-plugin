@@ -1,0 +1,1615 @@
+{
+ "base64-file-converter": {
+  "title": {
+   "en": "Base64 文件转换器",
+   "zh": "Base64 文件转换器"
+  },
+  "description": {
+   "en": "将字符串、文件或图像转换为其 Base64 表示形式。",
+   "zh": "将字符串、文件或图像转换为其 Base64 表示形式。"
+  },
+  "keywords": [
+   "base64",
+   "converter",
+   "upload",
+   "image",
+   "file",
+   "conversion",
+   "web",
+   "data",
+   "format"
+  ]
+ },
+ "base64-string-converter": {
+  "title": {
+   "en": "Base64 字符串编码/解码",
+   "zh": "Base64 字符串编码/解码"
+  },
+  "description": {
+   "en": "将字符串编码和解码为其 Base64 格式表示形式即可。",
+   "zh": "将字符串编码和解码为其 Base64 格式表示形式即可。"
+  },
+  "keywords": [
+   "base64",
+   "converter",
+   "conversion",
+   "web",
+   "data",
+   "format",
+   "atob",
+   "btoa"
+  ]
+ },
+ "basic-auth-generator": {
+  "title": {
+   "en": "基本身份验证生成器",
+   "zh": "基本身份验证生成器"
+  },
+  "description": {
+   "en": "从用户名和密码生成 base64 基本身份验证标头。",
+   "zh": "从用户名和密码生成 base64 基本身份验证标头。"
+  },
+  "keywords": [
+   "basic",
+   "auth",
+   "generator",
+   "username",
+   "password",
+   "base64",
+   "authentication",
+   "header",
+   "authorization"
+  ]
+ },
+ "text-to-unicode": {
+  "title": {
+   "en": "文本转 Unicode",
+   "zh": "文本转 Unicode"
+  },
+  "description": {
+   "en": "解析文本并将其转换为 unicode，反之亦然",
+   "zh": "解析文本并将其转换为 unicode，反之亦然"
+  },
+  "keywords": [
+   "text",
+   "to",
+   "unicode"
+  ]
+ },
+ "pdf-signature-checker": {
+  "title": {
+   "en": "PDF签名检查器",
+   "zh": "PDF签名检查器"
+  },
+  "description": {
+   "en": "验证PDF文件的签名。签名的PDF文件包含一个或多个签名，可用于确定文件的内容在签名后是否已被更改。",
+   "zh": "验证PDF文件的签名。签名的PDF文件包含一个或多个签名，可用于确定文件的内容在签名后是否已被更改。"
+  },
+  "keywords": [
+   "pdf",
+   "signature",
+   "checker",
+   "verify",
+   "validate",
+   "sign"
+  ]
+ },
+ "numeronym-generator": {
+  "title": {
+   "en": "数字名称生成器",
+   "zh": "数字名称生成器"
+  },
+  "description": {
+   "en": "数字名是一个用数字构成缩写的词。例如，“i18n”是“国际化”的名词，其中18表示单词中第一个i和最后一个n之间的字母数。",
+   "zh": "数字名是一个用数字构成缩写的词。例如，“i18n”是“国际化”的名词，其中18表示单词中第一个i和最后一个n之间的字母数。"
+  },
+  "keywords": [
+   "numeronym",
+   "generator",
+   "abbreviation",
+   "i18n",
+   "a11y",
+   "l10n"
+  ]
+ },
+ "mac-address-generator": {
+  "title": {
+   "en": "MAC 地址生成器",
+   "zh": "MAC 地址生成器"
+  },
+  "description": {
+   "en": "输入数量和前缀。MAC地址将以您选择的大小写（大写或小写）生成",
+   "zh": "输入数量和前缀。MAC地址将以您选择的大小写（大写或小写）生成"
+  },
+  "keywords": [
+   "mac",
+   "address",
+   "generator",
+   "random",
+   "prefix"
+  ]
+ },
+ "text-to-binary": {
+  "title": {
+   "en": "文本到 ASCII 二进制",
+   "zh": "文本到 ASCII 二进制"
+  },
+  "description": {
+   "en": "将文本转换为其 ASCII 二进制表示形式，反之亦然。",
+   "zh": "将文本转换为其 ASCII 二进制表示形式，反之亦然。"
+  },
+  "keywords": [
+   "text",
+   "to",
+   "binary",
+   "converter",
+   "encode",
+   "decode",
+   "ascii"
+  ]
+ },
+ "ulid-generator": {
+  "title": {
+   "en": "ULID 生成器",
+   "zh": "ULID 生成器"
+  },
+  "description": {
+   "en": "生成随机的通用唯一词典可排序标识符（ULID）。",
+   "zh": "生成随机的通用唯一词典可排序标识符（ULID）。"
+  },
+  "keywords": [
+   "ulid",
+   "generator",
+   "random",
+   "id",
+   "alphanumeric",
+   "identity",
+   "token",
+   "string",
+   "identifier",
+   "unique"
+  ]
+ },
+ "iban-validator-and-parser": {
+  "title": {
+   "en": "IBAN验证器和解析器",
+   "zh": "IBAN验证器和解析器"
+  },
+  "description": {
+   "en": "验证和分析IBAN编号。检查IBAN是否有效，并获取国家BBAN，如果它是QR-IBAN和IBAN友好格式。",
+   "zh": "验证和分析IBAN编号。检查IBAN是否有效，并获取国家BBAN，如果它是QR-IBAN和IBAN友好格式。"
+  },
+  "keywords": [
+   "iban",
+   "validator",
+   "and",
+   "parser",
+   "bic",
+   "bank"
+  ]
+ },
+ "string-obfuscator": {
+  "title": {
+   "en": "字符串混淆器",
+   "zh": "字符串混淆器"
+  },
+  "description": {
+   "en": "混淆字符串（如秘密、IBAN 或令牌），使其可共享和可识别，而不泄露其内容。",
+   "zh": "混淆字符串（如秘密、IBAN 或令牌），使其可共享和可识别，而不泄露其内容。"
+  },
+  "keywords": [
+   "string",
+   "obfuscator",
+   "secret",
+   "token",
+   "hide",
+   "obscure",
+   "mask",
+   "masking"
+  ]
+ },
+ "text-diff": {
+  "title": {
+   "en": "文本比较",
+   "zh": "文本比较"
+  },
+  "description": {
+   "en": "比较两个文本并查看它们之间的差异。",
+   "zh": "比较两个文本并查看它们之间的差异。"
+  },
+  "keywords": [
+   "text",
+   "diff",
+   "compare",
+   "string",
+   "text diff",
+   "code"
+  ]
+ },
+ "emoji-picker": {
+  "title": {
+   "en": "Emoji 选择器",
+   "zh": "Emoji 选择器"
+  },
+  "description": {
+   "en": "轻松复制和粘贴Emoji表情符号，并获得每个表情符号的unicode和code points值.",
+   "zh": "轻松复制和粘贴Emoji表情符号，并获得每个表情符号的unicode和code points值."
+  },
+  "keywords": [
+   "emoji",
+   "picker",
+   "unicode",
+   "copy",
+   "paste"
+  ]
+ },
+ "password-strength-analyser": {
+  "title": {
+   "en": "密码强度分析仪",
+   "zh": "密码强度分析仪"
+  },
+  "description": {
+   "en": "使用此密码强度分析器和破解时间估计工具来发现密码的强度。",
+   "zh": "使用此密码强度分析器和破解时间估计工具来发现密码的强度。"
+  },
+  "keywords": [
+   "password",
+   "strength",
+   "analyser",
+   "and",
+   "crack",
+   "time",
+   "estimation",
+   "brute",
+   "force",
+   "attack",
+   "entropy",
+   "cracking",
+   "hash",
+   "hashing",
+   "algorithm",
+   "algorithms",
+   "md5",
+   "sha1",
+   "sha256",
+   "sha512",
+   "bcrypt",
+   "scrypt",
+   "argon2",
+   "argon2id",
+   "argon2i",
+   "argon2d"
+  ]
+ },
+ "yaml-to-toml": {
+  "title": {
+   "en": "YAML 到 TOML",
+   "zh": "YAML 到 TOML"
+  },
+  "description": {
+   "en": "解析YAML并将其转换为TOML。",
+   "zh": "解析YAML并将其转换为TOML。"
+  },
+  "keywords": [
+   "yaml",
+   "to",
+   "toml",
+   "convert",
+   "transform"
+  ]
+ },
+ "json-to-toml": {
+  "title": {
+   "en": "JSON 转 TOML",
+   "zh": "JSON 转 TOML"
+  },
+  "description": {
+   "en": "解析JSON并将其转换为TOML。",
+   "zh": "解析JSON并将其转换为TOML。"
+  },
+  "keywords": [
+   "json",
+   "parse",
+   "toml",
+   "convert",
+   "transform"
+  ]
+ },
+ "toml-to-yaml": {
+  "title": {
+   "en": "TOML 到 YAML",
+   "zh": "TOML 到 YAML"
+  },
+  "description": {
+   "en": "Parse and convert TOML to YAML.",
+   "zh": "Parse and convert TOML to YAML."
+  },
+  "keywords": [
+   "toml",
+   "yaml",
+   "convert",
+   "online",
+   "transform",
+   "parse"
+  ]
+ },
+ "toml-to-json": {
+  "title": {
+   "en": "TOML 到 JSON",
+   "zh": "TOML 到 JSON"
+  },
+  "description": {
+   "en": "解析TOML并将其转换为JSON。",
+   "zh": "解析TOML并将其转换为JSON。"
+  },
+  "keywords": [
+   "toml",
+   "json",
+   "convert",
+   "online",
+   "transform",
+   "parser"
+  ]
+ },
+ "json-to-csv": {
+  "title": {
+   "en": "JSON 转 CSV",
+   "zh": "JSON 转 CSV"
+  },
+  "description": {
+   "en": "使用自动标头检测将JSON转换为CSV。",
+   "zh": "使用自动标头检测将JSON转换为CSV。"
+  },
+  "keywords": [
+   "json",
+   "to",
+   "csv",
+   "convert"
+  ]
+ },
+ "camera-recorder": {
+  "title": {
+   "en": "摄像机记录器",
+   "zh": "摄像机记录器"
+  },
+  "description": {
+   "en": "从网络摄像头或照相机拍摄照片或录制视频。",
+   "zh": "从网络摄像头或照相机拍摄照片或录制视频。"
+  },
+  "keywords": [
+   "camera",
+   "recoder"
+  ]
+ },
+ "list-converter": {
+  "title": {
+   "en": "List 转换器",
+   "zh": "List 转换器"
+  },
+  "description": {
+   "en": "该工具可以处理基于数组的数据，并将各种更改（转置、添加前缀和后缀、反向列表、排序列表、小写值、截断值）应用于每一行。",
+   "zh": "该工具可以处理基于数组的数据，并将各种更改（转置、添加前缀和后缀、反向列表、排序列表、小写值、截断值）应用于每一行。"
+  },
+  "keywords": [
+   "list",
+   "converter",
+   "sort",
+   "reverse",
+   "prefix",
+   "suffix",
+   "lowercase",
+   "truncate"
+  ]
+ },
+ "phone-parser-and-formatter": {
+  "title": {
+   "en": "电话分析器和格式化程序",
+   "zh": "电话分析器和格式化程序"
+  },
+  "description": {
+   "en": "解析、验证和格式化电话号码。获取有关电话号码的信息，如国家/地区代码、类型等。",
+   "zh": "解析、验证和格式化电话号码。获取有关电话号码的信息，如国家/地区代码、类型等。"
+  },
+  "keywords": [
+   "phone",
+   "parser",
+   "formatter",
+   "validate",
+   "format",
+   "number",
+   "telephone",
+   "mobile",
+   "cell",
+   "international",
+   "national"
+  ]
+ },
+ "json-diff": {
+  "title": {
+   "en": "JSON 差异比较",
+   "zh": "JSON 差异比较"
+  },
+  "description": {
+   "en": "比较两个JSON对象并获得它们之间的差异。",
+   "zh": "比较两个JSON对象并获得它们之间的差异。"
+  },
+  "keywords": [
+   "json",
+   "diff",
+   "compare",
+   "difference",
+   "object",
+   "data"
+  ]
+ },
+ "ipv4-range-expander": {
+  "title": {
+   "en": "IPv4范围扩展器",
+   "zh": "IPv4范围扩展器"
+  },
+  "description": {
+   "en": "给定起始和结束IPv4地址，此工具使用其CIDR表示法计算有效的IPv4网络。",
+   "zh": "给定起始和结束IPv4地址，此工具使用其CIDR表示法计算有效的IPv4网络。"
+  },
+  "keywords": [
+   "ipv4",
+   "range",
+   "expander",
+   "subnet",
+   "creator",
+   "cidr"
+  ]
+ },
+ "http-status-codes": {
+  "title": {
+   "en": "HTTP 状态码",
+   "zh": "HTTP 状态码"
+  },
+  "description": {
+   "en": "所有HTTP状态的列表对其名称和含义解释。",
+   "zh": "所有HTTP状态的列表对其名称和含义解释。"
+  },
+  "keywords": []
+ },
+ "yaml-to-json-converter": {
+  "title": {
+   "en": "YAML到JSON转换器",
+   "zh": "YAML到JSON转换器"
+  },
+  "description": {
+   "en": "使用此在线转换器将YAML转换为JSON。",
+   "zh": "使用此在线转换器将YAML转换为JSON。"
+  },
+  "keywords": [
+   "yaml",
+   "to",
+   "json"
+  ]
+ },
+ "json-to-yaml-converter": {
+  "title": {
+   "en": "JSON到YAML转换器",
+   "zh": "JSON到YAML转换器"
+  },
+  "description": {
+   "en": "在线转换将JSON转换为YAML。",
+   "zh": "在线转换将JSON转换为YAML。"
+  },
+  "keywords": [
+   "yaml",
+   "to",
+   "json"
+  ]
+ },
+ "ipv6-ula-generator": {
+  "title": {
+   "en": "IPv6 ULA生成器",
+   "zh": "IPv6 ULA生成器"
+  },
+  "description": {
+   "en": "根据RFC4193在网络上生成您自己的本地不可路由IP地址。",
+   "zh": "根据RFC4193在网络上生成您自己的本地不可路由IP地址。"
+  },
+  "keywords": [
+   "ipv6",
+   "ula",
+   "generator",
+   "rfc4193",
+   "network",
+   "private"
+  ]
+ },
+ "ipv4-address-converter": {
+  "title": {
+   "en": "Ipv4地址转换器",
+   "zh": "Ipv4地址转换器"
+  },
+  "description": {
+   "en": "在ipv6中，将ip地址转换为十进制、二进制、十六进制或事件",
+   "zh": "在ipv6中，将ip地址转换为十进制、二进制、十六进制或事件"
+  },
+  "keywords": [
+   "ipv4",
+   "address",
+   "converter",
+   "decimal",
+   "hexadecimal",
+   "binary",
+   "ipv6"
+  ]
+ },
+ "benchmark-builder": {
+  "title": {
+   "en": "基准生成器",
+   "zh": "基准生成器"
+  },
+  "description": {
+   "en": "简单的在线基准构建器可以轻松比较任务的执行时间。",
+   "zh": "简单的在线基准构建器可以轻松比较任务的执行时间。"
+  },
+  "keywords": [
+   "benchmark",
+   "builder",
+   "execution",
+   "duration",
+   "mean",
+   "variance"
+  ]
+ },
+ "user-agent-parser": {
+  "title": {
+   "en": "用户代理分析器",
+   "zh": "用户代理分析器"
+  },
+  "description": {
+   "en": "从用户代理字符串中检测和分析浏览器、引擎、操作系统、CPU和设备类型/型号。",
+   "zh": "从用户代理字符串中检测和分析浏览器、引擎、操作系统、CPU和设备类型/型号。"
+  },
+  "keywords": [
+   "user",
+   "agent",
+   "parser",
+   "browser",
+   "engine",
+   "os",
+   "cpu",
+   "device",
+   "user-agent",
+   "client"
+  ]
+ },
+ "ipv4-subnet-calculator": {
+  "title": {
+   "en": "IPv4子网计算器",
+   "zh": "IPv4子网计算器"
+  },
+  "description": {
+   "en": "解析IPv4 CIDR块，并获取有关子网络的所有所需信息。",
+   "zh": "解析IPv4 CIDR块，并获取有关子网络的所有所需信息。"
+  },
+  "keywords": [
+   "ipv4",
+   "subnet",
+   "calculator",
+   "mask",
+   "network",
+   "cidr",
+   "netmask",
+   "bitmask",
+   "broadcast",
+   "address"
+  ]
+ },
+ "docker-run-to-docker-compose-converter": {
+  "title": {
+   "en": "Docker Run 到 docker-compose 转换器",
+   "zh": "Docker Run 到 docker-compose 转换器"
+  },
+  "description": {
+   "en": "将 docker run 命令行转换为 docker-compose 文件!",
+   "zh": "将 docker run 命令行转换为 docker-compose 文件!"
+  },
+  "keywords": [
+   "docker",
+   "run",
+   "compose",
+   "yaml",
+   "yml",
+   "convert",
+   "deamon"
+  ]
+ },
+ "html-wysiwyg-editor": {
+  "title": {
+   "en": "HTML所见即所得编辑器",
+   "zh": "HTML所见即所得编辑器"
+  },
+  "description": {
+   "en": "在线HTML编辑器具有功能丰富的所见即所得编辑器，立即获得内容的源代码。",
+   "zh": "在线HTML编辑器具有功能丰富的所见即所得编辑器，立即获得内容的源代码。"
+  },
+  "keywords": [
+   "html",
+   "wysiwyg",
+   "editor",
+   "p",
+   "ul",
+   "ol",
+   "converter",
+   "live"
+  ]
+ },
+ "rsa-key-pair-generator": {
+  "title": {
+   "en": "RSA密钥对生成器",
+   "zh": "RSA密钥对生成器"
+  },
+  "description": {
+   "en": "生成新的随机RSA私钥和公钥pem证书。",
+   "zh": "生成新的随机RSA私钥和公钥pem证书。"
+  },
+  "keywords": [
+   "rsa",
+   "key",
+   "pair",
+   "generator",
+   "public",
+   "private",
+   "secret",
+   "ssh",
+   "pem"
+  ]
+ },
+ "text-to-nato-alphabet": {
+  "title": {
+   "en": "文本转北约字母表",
+   "zh": "文本转北约字母表"
+  },
+  "description": {
+   "en": "将文本转换为北约拼音字母以进行口头传播。",
+   "zh": "将文本转换为北约拼音字母以进行口头传播。"
+  },
+  "keywords": [
+   "string",
+   "nato",
+   "alphabet",
+   "phonetic",
+   "oral",
+   "transmission"
+  ]
+ },
+ "slugify-string": {
+  "title": {
+   "en": "打乱字符串",
+   "zh": "打乱字符串"
+  },
+  "description": {
+   "en": "确保字符串 url、文件名和 id 安全。",
+   "zh": "确保字符串 url、文件名和 id 安全。"
+  },
+  "keywords": [
+   "slugify",
+   "string",
+   "escape",
+   "emoji",
+   "special",
+   "character",
+   "space",
+   "trim"
+  ]
+ },
+ "keycode-info": {
+  "title": {
+   "en": "Keycode 信息",
+   "zh": "Keycode 信息"
+  },
+  "description": {
+   "en": "查找任何按下的键的javascript键代码、代码、位置和修饰符。",
+   "zh": "查找任何按下的键的javascript键代码、代码、位置和修饰符。"
+  },
+  "keywords": [
+   "keycode",
+   "info",
+   "code",
+   "javascript",
+   "event",
+   "keycodes",
+   "which",
+   "keyboard",
+   "press",
+   "modifier",
+   "alt",
+   "ctrl",
+   "meta",
+   "shift"
+  ]
+ },
+ "json-minify": {
+  "title": {
+   "en": "JSON 压缩",
+   "zh": "JSON 压缩"
+  },
+  "description": {
+   "en": "通过删除不必要的空白来缩小和压缩JSON。",
+   "zh": "通过删除不必要的空白来缩小和压缩JSON。"
+  },
+  "keywords": [
+   "json",
+   "minify",
+   "format"
+  ]
+ },
+ "bcrypt": {
+  "title": {
+   "en": "加密",
+   "zh": "加密"
+  },
+  "description": {
+   "en": "使用bcrypt对文本字符串进行哈希和比较。Bcrypt是一个基于Blowfish密码的密码哈希函数。",
+   "zh": "使用bcrypt对文本字符串进行哈希和比较。Bcrypt是一个基于Blowfish密码的密码哈希函数。"
+  },
+  "keywords": [
+   "bcrypt",
+   "hash",
+   "compare",
+   "password",
+   "salt",
+   "round",
+   "storage",
+   "crypto"
+  ]
+ },
+ "bip39-generator": {
+  "title": {
+   "en": "BIP39密码生成器",
+   "zh": "BIP39密码生成器"
+  },
+  "description": {
+   "en": "从现有或随机助记符生成BIP39密码短语，或从密码短语获取助记符。",
+   "zh": "从现有或随机助记符生成BIP39密码短语，或从密码短语获取助记符。"
+  },
+  "keywords": [
+   "BIP39",
+   "passphrase",
+   "generator",
+   "mnemonic",
+   "entropy"
+  ]
+ },
+ "case-converter": {
+  "title": {
+   "en": "大小写转换",
+   "zh": "大小写转换"
+  },
+  "description": {
+   "en": "更改字符串的大小写并在不同格式之间进行选择",
+   "zh": "更改字符串的大小写并在不同格式之间进行选择"
+  },
+  "keywords": [
+   "case",
+   "converter",
+   "camelCase",
+   "capitalCase",
+   "constantCase",
+   "dotCase",
+   "headerCase",
+   "noCase",
+   "paramCase",
+   "pascalCase",
+   "pathCase",
+   "sentenceCase",
+   "snakeCase"
+  ]
+ },
+ "chmod-calculator": {
+  "title": {
+   "en": "Chmod 计算器",
+   "zh": "Chmod 计算器"
+  },
+  "description": {
+   "en": "使用此在线的chmod计算器计算chmod权限和命令。",
+   "zh": "使用此在线的chmod计算器计算chmod权限和命令。"
+  },
+  "keywords": [
+   "chmod",
+   "calculator",
+   "file",
+   "permission",
+   "files",
+   "directory",
+   "folder",
+   "recursive",
+   "generator",
+   "octal"
+  ]
+ },
+ "chronometer": {
+  "title": {
+   "en": "计时器",
+   "zh": "计时器"
+  },
+  "description": {
+   "en": "监控事物的持续时间。基本上是一种具有简单计时器功能的计时器。",
+   "zh": "监控事物的持续时间。基本上是一种具有简单计时器功能的计时器。"
+  },
+  "keywords": [
+   "chronometer",
+   "time",
+   "lap",
+   "duration",
+   "measure",
+   "pause",
+   "resume",
+   "stopwatch"
+  ]
+ },
+ "color-converter": {
+  "title": {
+   "en": "Color 选择器",
+   "zh": "Color 选择器"
+  },
+  "description": {
+   "en": "在不同格式（十六进制、rgb、hsl和css名称）之间转换颜色",
+   "zh": "在不同格式（十六进制、rgb、hsl和css名称）之间转换颜色"
+  },
+  "keywords": [
+   "color",
+   "converter"
+  ]
+ },
+ "crontab-generator": {
+  "title": {
+   "en": "Crontab 表达式生成",
+   "zh": "Crontab 表达式生成"
+  },
+  "description": {
+   "en": "验证并生成crontab，并获取cron调度的可读描述。",
+   "zh": "验证并生成crontab，并获取cron调度的可读描述。"
+  },
+  "keywords": [
+   "crontab",
+   "generator",
+   "cronjob",
+   "cron",
+   "schedule",
+   "parse",
+   "expression",
+   "year",
+   "month",
+   "week",
+   "day",
+   "minute",
+   "second"
+  ]
+ },
+ "date-converter": {
+  "title": {
+   "en": "日期时间转换器",
+   "zh": "日期时间转换器"
+  },
+  "description": {
+   "en": "将日期和时间转换为各种不同的格式",
+   "zh": "将日期和时间转换为各种不同的格式"
+  },
+  "keywords": [
+   "date",
+   "time",
+   "converter",
+   "iso",
+   "utc",
+   "timezone",
+   "year",
+   "month",
+   "day",
+   "minute",
+   "seconde"
+  ]
+ },
+ "device-information": {
+  "title": {
+   "en": "设备信息",
+   "zh": "设备信息"
+  },
+  "description": {
+   "en": "获取有关当前设备的信息（屏幕大小、像素比率、用户代理…）",
+   "zh": "获取有关当前设备的信息（屏幕大小、像素比率、用户代理…）"
+  },
+  "keywords": [
+   "device",
+   "information",
+   "screen",
+   "pixel",
+   "ratio",
+   "status",
+   "data",
+   "computer",
+   "size",
+   "user",
+   "agent"
+  ]
+ },
+ "encryption": {
+  "title": {
+   "en": "加密/解密文本",
+   "zh": "加密/解密文本"
+  },
+  "description": {
+   "en": "使用加密算法（如AES、TripleDES、Rabbit或RC4）加密和解密文本明文。",
+   "zh": "使用加密算法（如AES、TripleDES、Rabbit或RC4）加密和解密文本明文。"
+  },
+  "keywords": [
+   "cypher",
+   "encipher",
+   "text",
+   "AES",
+   "TripleDES",
+   "Rabbit",
+   "RC4"
+  ]
+ },
+ "eta-calculator": {
+  "title": {
+   "en": "ETA 计算器",
+   "zh": "ETA 计算器"
+  },
+  "description": {
+   "en": "ETA（估计到达时间）计算器，用于知道任务的近似结束时间，例如下载的结束时刻。",
+   "zh": "ETA（估计到达时间）计算器，用于知道任务的近似结束时间，例如下载的结束时刻。"
+  },
+  "keywords": [
+   "eta",
+   "calculator",
+   "estimated",
+   "time",
+   "arrival",
+   "average"
+  ]
+ },
+ "percentage-calculator": {
+  "title": {
+   "en": "百分比计算器",
+   "zh": "百分比计算器"
+  },
+  "description": {
+   "en": "轻松计算从一个值到另一个值的百分比，或从百分比到值的百分比。",
+   "zh": "轻松计算从一个值到另一个值的百分比，或从百分比到值的百分比。"
+  },
+  "keywords": [
+   "percentage",
+   "calculator",
+   "calculate",
+   "value",
+   "number",
+   "%"
+  ]
+ },
+ "git-memo": {
+  "title": {
+   "en": "Git 备忘录",
+   "zh": "Git 备忘录"
+  },
+  "description": {
+   "en": "Git是一种去中心化的版本管理软件。使用此备忘单，您可以快速访问最常见的git命令.",
+   "zh": "Git是一种去中心化的版本管理软件。使用此备忘单，您可以快速访问最常见的git命令."
+  },
+  "keywords": [
+   "git",
+   "push",
+   "force",
+   "pull",
+   "commit",
+   "amend",
+   "rebase",
+   "merge",
+   "reset",
+   "soft",
+   "hard",
+   "lease"
+  ]
+ },
+ "hash-text": {
+  "title": {
+   "en": "Hash 文本",
+   "zh": "Hash 文本"
+  },
+  "description": {
+   "en": "使用所需的函数哈希文本字符串：MD5、SHA1、SHA256、SHA224、SHA512、SHA384、SHA3或RIPEMD160",
+   "zh": "使用所需的函数哈希文本字符串：MD5、SHA1、SHA256、SHA224、SHA512、SHA384、SHA3或RIPEMD160"
+  },
+  "keywords": [
+   "hash",
+   "digest",
+   "crypto",
+   "security",
+   "text",
+   "MD5",
+   "SHA1",
+   "SHA256",
+   "SHA224",
+   "SHA512",
+   "SHA384",
+   "SHA3",
+   "RIPEMD160"
+  ]
+ },
+ "hmac-generator": {
+  "title": {
+   "en": "Hmac 生成器",
+   "zh": "Hmac 生成器"
+  },
+  "description": {
+   "en": "使用密钥和您喜欢的哈希函数计算基于哈希的消息身份验证代码（HMAC）。",
+   "zh": "使用密钥和您喜欢的哈希函数计算基于哈希的消息身份验证代码（HMAC）。"
+  },
+  "keywords": [
+   "hmac",
+   "generator",
+   "MD5",
+   "SHA1",
+   "SHA256",
+   "SHA224",
+   "SHA512",
+   "SHA384",
+   "SHA3",
+   "RIPEMD160"
+  ]
+ },
+ "html-entities": {
+  "title": {
+   "en": "转义html实体",
+   "zh": "转义html实体"
+  },
+  "description": {
+   "en": "转义或unescape html实体（将<、>、&、“和\\\\'替换为其html版本）",
+   "zh": "转义或unescape html实体（将<、>、&、“和\\\\'替换为其html版本）"
+  },
+  "keywords": [
+   "html",
+   "entities",
+   "escape",
+   "unescape",
+   "special",
+   "characters",
+   "tags"
+  ]
+ },
+ "base-converter": {
+  "title": {
+   "en": "整数基转换器",
+   "zh": "整数基转换器"
+  },
+  "description": {
+   "en": "在不同的基数（十进制、十六进制、二进制、八进制、base64…）之间转换数字",
+   "zh": "在不同的基数（十进制、十六进制、二进制、八进制、base64…）之间转换数字"
+  },
+  "keywords": [
+   "integer",
+   "number",
+   "base",
+   "conversion",
+   "decimal",
+   "hexadecimal",
+   "binary",
+   "octal",
+   "base64"
+  ]
+ },
+ "json-prettify": {
+  "title": {
+   "en": "JSON美化和格式化",
+   "zh": "JSON美化和格式化"
+  },
+  "description": {
+   "en": "将JSON字符串修饰为友好的可读格式。",
+   "zh": "将JSON字符串修饰为友好的可读格式。"
+  },
+  "keywords": [
+   "json",
+   "viewer",
+   "prettify",
+   "format"
+  ]
+ },
+ "jwt-parser": {
+  "title": {
+   "en": "JWT 解析器",
+   "zh": "JWT 解析器"
+  },
+  "description": {
+   "en": "解析和解码JSON Web Token（jwt）并显示其内容。",
+   "zh": "解析和解码JSON Web Token（jwt）并显示其内容。"
+  },
+  "keywords": [
+   "jwt",
+   "parser",
+   "decode",
+   "typ",
+   "alg",
+   "iss",
+   "sub",
+   "aud",
+   "exp",
+   "nbf",
+   "iat",
+   "jti",
+   "json",
+   "web",
+   "token"
+  ]
+ },
+ "lorem-ipsum-generator": {
+  "title": {
+   "en": "Lorem ipsum生成器",
+   "zh": "Lorem ipsum生成器"
+  },
+  "description": {
+   "en": "Lorem ipsum是一种占位符文本，通常用于演示文档或字体的视觉形式，而不依赖于有意义的内容",
+   "zh": "Lorem ipsum是一种占位符文本，通常用于演示文档或字体的视觉形式，而不依赖于有意义的内容"
+  },
+  "keywords": [
+   "lorem",
+   "ipsum",
+   "dolor",
+   "sit",
+   "amet",
+   "placeholder",
+   "text",
+   "filler",
+   "random",
+   "generator"
+  ]
+ },
+ "math-evaluator": {
+  "title": {
+   "en": "数学计算器",
+   "zh": "数学计算器"
+  },
+  "description": {
+   "en": "计算数学表达式的计算器。您可以使用sqrt、cos、sin、abs等函数。",
+   "zh": "计算数学表达式的计算器。您可以使用sqrt、cos、sin、abs等函数。"
+  },
+  "keywords": [
+   "math",
+   "evaluator",
+   "calculator",
+   "expression",
+   "abs",
+   "acos",
+   "acosh",
+   "acot",
+   "acoth",
+   "acsc",
+   "acsch",
+   "asec",
+   "asech",
+   "asin",
+   "asinh",
+   "atan",
+   "atan2",
+   "atanh",
+   "cos",
+   "cosh",
+   "cot",
+   "coth",
+   "csc",
+   "csch",
+   "sec",
+   "sech",
+   "sin",
+   "sinh",
+   "sqrt",
+   "tan",
+   "tanh"
+  ]
+ },
+ "og-meta-generator": {
+  "title": {
+   "en": "开放式图形元生成器",
+   "zh": "开放式图形元生成器"
+  },
+  "description": {
+   "en": "为您的网站生成开放式图形和社交html元标记。",
+   "zh": "为您的网站生成开放式图形和社交html元标记。"
+  },
+  "keywords": [
+   "meta",
+   "tag",
+   "generator",
+   "social",
+   "title",
+   "description",
+   "image",
+   "share",
+   "online",
+   "website",
+   "open",
+   "graph",
+   "og"
+  ]
+ },
+ "mime-types": {
+  "title": {
+   "en": "mime类型",
+   "zh": "mime类型"
+  },
+  "description": {
+   "en": "将mime类型转换为扩展，反之亦然。",
+   "zh": "将mime类型转换为扩展，反之亦然。"
+  },
+  "keywords": [
+   "mime",
+   "types",
+   "extension",
+   "content",
+   "type"
+  ]
+ },
+ "otp-generator": {
+  "title": {
+   "en": "OTP代码生成器",
+   "zh": "OTP代码生成器"
+  },
+  "description": {
+   "en": "为多因素身份验证生成和验证基于时间的OTP（一次性密码）。",
+   "zh": "为多因素身份验证生成和验证基于时间的OTP（一次性密码）。"
+  },
+  "keywords": [
+   "otp",
+   "code",
+   "generator",
+   "validator",
+   "one",
+   "time",
+   "password",
+   "authentication",
+   "MFA",
+   "mobile",
+   "device",
+   "security",
+   "TOTP",
+   "Time",
+   "HMAC"
+  ]
+ },
+ "qrcode-generator": {
+  "title": {
+   "en": "二维码生成器",
+   "zh": "二维码生成器"
+  },
+  "description": {
+   "en": "生成并下载url或文本的QR代码，并自定义背景和前景颜色。",
+   "zh": "生成并下载url或文本的QR代码，并自定义背景和前景颜色。"
+  },
+  "keywords": [
+   "qr",
+   "code",
+   "generator",
+   "square",
+   "color",
+   "link",
+   "low",
+   "medium",
+   "quartile",
+   "high",
+   "transparent"
+  ]
+ },
+ "wifi-qrcode-generator": {
+  "title": {
+   "en": "WiFi 二维码生成器",
+   "zh": "WiFi 二维码生成器"
+  },
+  "description": {
+   "en": "生成和下载QR码以快速连接到WiFi网络。",
+   "zh": "生成和下载QR码以快速连接到WiFi网络。"
+  },
+  "keywords": [
+   "qr",
+   "code",
+   "generator",
+   "square",
+   "color",
+   "link",
+   "low",
+   "medium",
+   "quartile",
+   "high",
+   "transparent",
+   "wifi"
+  ]
+ },
+ "random-port-generator": {
+  "title": {
+   "en": "随机端口生成",
+   "zh": "随机端口生成"
+  },
+  "description": {
+   "en": "生成“已知”端口范围（0-1023）之外的随机端口号。",
+   "zh": "生成“已知”端口范围（0-1023）之外的随机端口号。"
+  },
+  "keywords": [
+   "system",
+   "port",
+   "lan",
+   "generator",
+   "random",
+   "development",
+   "computer"
+  ]
+ },
+ "roman-numeral-converter": {
+  "title": {
+   "en": "罗马数字转换器",
+   "zh": "罗马数字转换器"
+  },
+  "description": {
+   "en": "将罗马数字转换为数字，并将数字转换为罗马数字。",
+   "zh": "将罗马数字转换为数字，并将数字转换为罗马数字。"
+  },
+  "keywords": [
+   "roman",
+   "arabic",
+   "converter",
+   "X",
+   "I",
+   "V",
+   "L",
+   "C",
+   "D",
+   "M"
+  ]
+ },
+ "sql-prettify": {
+  "title": {
+   "en": "SQL 美化和格式化",
+   "zh": "SQL 美化和格式化"
+  },
+  "description": {
+   "en": "在线格式化和美化您的 SQL 查询（它支持各种 SQL 方言）。",
+   "zh": "在线格式化和美化您的 SQL 查询（它支持各种 SQL 方言）。"
+  },
+  "keywords": [
+   "sql",
+   "prettify",
+   "beautify",
+   "GCP BigQuery",
+   "IBM DB2",
+   "Apache Hive",
+   "MariaDB",
+   "MySQL",
+   "Couchbase N1QL",
+   "Oracle PL/SQL",
+   "PostgreSQL",
+   "Amazon Redshift",
+   "Spark",
+   "SQL Server Transact-SQL"
+  ]
+ },
+ "svg-placeholder-generator": {
+  "title": {
+   "en": "SVG 占位符生成器",
+   "zh": "SVG 占位符生成器"
+  },
+  "description": {
+   "en": "生成 svg 图像以用作应用程序中的占位符。",
+   "zh": "生成 svg 图像以用作应用程序中的占位符。"
+  },
+  "keywords": [
+   "svg",
+   "placeholder",
+   "generator",
+   "image",
+   "size",
+   "mockup"
+  ]
+ },
+ "temperature-converter": {
+  "title": {
+   "en": "温度转换器",
+   "zh": "温度转换器"
+  },
+  "description": {
+   "en": "开尔文、摄氏度、华氏度、兰金、德莱尔、牛顿、雷奥穆尔和罗默温度度数转换。",
+   "zh": "开尔文、摄氏度、华氏度、兰金、德莱尔、牛顿、雷奥穆尔和罗默温度度数转换。"
+  },
+  "keywords": [
+   "temperature",
+   "converter",
+   "degree",
+   "Kelvin",
+   "Celsius",
+   "Fahrenheit",
+   "Rankine",
+   "Delisle",
+   "Newton",
+   "Réaumur",
+   "Rømer"
+  ]
+ },
+ "text-statistics": {
+  "title": {
+   "en": "文本统计",
+   "zh": "文本统计"
+  },
+  "description": {
+   "en": "获取有关文本、字符数、字数、大小等的信息",
+   "zh": "获取有关文本、字符数、字数、大小等的信息"
+  },
+  "keywords": [
+   "text",
+   "statistics",
+   "length",
+   "characters",
+   "count",
+   "size",
+   "bytes"
+  ]
+ },
+ "token-generator": {
+  "title": {
+   "en": "Token 生成器",
+   "zh": "Token 生成器"
+  },
+  "description": {
+   "en": "使用您想要的字符、大写或小写字母、数字和/或符号生成随机字符串。",
+   "zh": "使用您想要的字符、大写或小写字母、数字和/或符号生成随机字符串。"
+  },
+  "keywords": [
+   "token",
+   "random",
+   "string",
+   "alphanumeric",
+   "symbols",
+   "number",
+   "letters",
+   "lowercase",
+   "uppercase",
+   "password"
+  ]
+ },
+ "url-encoder": {
+  "title": {
+   "en": "编码/解码url格式的字符串",
+   "zh": "编码/解码url格式的字符串"
+  },
+  "description": {
+   "en": "编码为url编码格式（也称为“百分比编码”）或从中解码。",
+   "zh": "编码为url编码格式（也称为“百分比编码”）或从中解码。"
+  },
+  "keywords": [
+   "url",
+   "encode",
+   "decode",
+   "percent",
+   "%20",
+   "format"
+  ]
+ },
+ "url-parser": {
+  "title": {
+   "en": "Url分析器",
+   "zh": "Url分析器"
+  },
+  "description": {
+   "en": "解析url字符串以获取所有不同的部分（协议、来源、参数、端口、用户名密码…）",
+   "zh": "解析url字符串以获取所有不同的部分（协议、来源、参数、端口、用户名密码…）"
+  },
+  "keywords": [
+   "url",
+   "parser",
+   "protocol",
+   "origin",
+   "params",
+   "port",
+   "username",
+   "password",
+   "href"
+  ]
+ },
+ "uuid-generator": {
+  "title": {
+   "en": "UUIDs 生成器",
+   "zh": "UUIDs 生成器"
+  },
+  "description": {
+   "en": "通用唯一标识符（UUID）是一个128位数字，用于标识计算机系统中的信息。可能的UUID数量为16^32，即2^128或约3.4x10^38（这是一个很大的数字！）。",
+   "zh": "通用唯一标识符（UUID）是一个128位数字，用于标识计算机系统中的信息。可能的UUID数量为16^32，即2^128或约3.4x10^38（这是一个很大的数字！）。"
+  },
+  "keywords": [
+   "uuid",
+   "v4",
+   "random",
+   "id",
+   "alphanumeric",
+   "identity",
+   "token",
+   "string",
+   "identifier",
+   "unique",
+   "v1",
+   "v3",
+   "v5",
+   "nil"
+  ]
+ },
+ "mac-address-lookup": {
+  "title": {
+   "en": "MAC地址查找",
+   "zh": "MAC地址查找"
+  },
+  "description": {
+   "en": "通过设备的MAC地址查找设备的供应商和制造商。",
+   "zh": "通过设备的MAC地址查找设备的供应商和制造商。"
+  },
+  "keywords": [
+   "mac",
+   "address",
+   "lookup",
+   "vendor",
+   "parser",
+   "manufacturer"
+  ]
+ },
+ "xml-formatter": {
+  "title": {
+   "en": "XML 格式化",
+   "zh": "XML 格式化"
+  },
+  "description": {
+   "en": "将XML字符串修饰为友好的可读格式。",
+   "zh": "将XML字符串修饰为友好的可读格式。"
+  },
+  "keywords": [
+   "xml",
+   "prettify",
+   "format"
+  ]
+ },
+ "yaml-prettify": {
+  "title": {
+   "en": "YAML美化和格式化",
+   "zh": "YAML美化和格式化"
+  },
+  "description": {
+   "en": "将YAML字符串修饰为友好的可读格式。",
+   "zh": "将YAML字符串修饰为友好的可读格式。"
+  },
+  "keywords": [
+   "yaml",
+   "viewer",
+   "prettify",
+   "format"
+  ]
+ },
+ "ascii-text-drawer": {
+  "title": {
+   "en": "ASCII Art Text Generator",
+   "zh": "ASCII 艺术字生成器"
+  },
+  "description": {
+   "en": "Create ASCII art text with many fonts and styles.",
+   "zh": "用多种字体和样式创建 ASCII 艺术字。"
+  },
+  "keywords": [
+   "ascii",
+   "asciiart",
+   "text",
+   "drawer"
+  ]
+ },
+ "safelink-decoder": {
+  "title": {
+   "en": "Outlook Safelink decoder",
+   "zh": "Outlook Safelink 解码器"
+  },
+  "description": {
+   "en": "Decode Outlook SafeLink links",
+   "zh": "解码 Outlook SafeLink 链接"
+  },
+  "keywords": [
+   "outlook",
+   "safelink",
+   "decoder"
+  ]
+ }
+}

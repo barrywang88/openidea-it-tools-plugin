@@ -1,0 +1,23 @@
+id = "io.github.barrywang.ittools"
+name = "IT Tools"
+version = "0.1.0"
+description = "A collection of handy developer tools inside the IDE: JSON/YAML/TOML/XML/SQL formatting, hashing, HMAC, AES, bcrypt, RSA, TOTP, JWT, UUID/ULID, encoders and decoders, IP and subnet calculators, QR codes, ASCII art, diffs and more. Everything runs locally in the plugin's sandboxed page; nothing is sent anywhere."
+authors = ["barrywang"]
+license = "Apache-2.0"
+categories = ["tools"]
+icon = "icon.svg"
+engines.openidea = "^1.21"
+
+[capabilities]
+required = ["clipboard"]
+
+[capabilities.reasons]
+"clipboard" = "Copies a tool's result (formatted JSON, a hash, a generated token, a QR code payload…) to the clipboard."
+
+[[contributes.views]]
+id = "tools"
+title = "IT Tools"
+icon = "icon.svg"
+location = "right"
+web = "web/index.html"
+header = "none"
