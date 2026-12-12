@@ -5,6 +5,7 @@ import { build } from 'esbuild';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { writeNotices } from './notices.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -39,6 +40,15 @@ const result = await build({
 
 const out = result.metafile.outputs[path.relative(root, path.join(root, 'web/app.js'))];
 console.log(`web/app.js  ${(out.bytes / 1024 / 1024).toFixed(2)} MiB`);
+
+// The notices must ship with the bundle they describe.
+const version = fs
+  .readFileSync(path.join(root, 'plugin.toml'), 'utf8')
+  .match(/^version\s*=\s*"([^"]+)"/m)?.[1];
+const notices = writeNotices(root, result.metafile, { tag: `v${version}` });
+console.log(
+  `THIRD-PARTY-NOTICES.txt  ${notices.packages} components, ${(notices.bytes / 1024).toFixed(0)} KiB`,
+);
 
 // Completeness check: every tool in the metadata must be registered.
 const { missingTools, allTools } = await import(path.join(root, 'src/tools/index.js'));
